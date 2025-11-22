@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Mon site bars/restos{% endblock %}</title>
+</head>
+<body>
+    <header>
+        <h1>Mon site bars/restos</h1>
+        <nav>
+            <a href="{{ url_for('main.index') }}">Accueil</a>
+        </nav>
+    </header>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+</body>
+</html>
